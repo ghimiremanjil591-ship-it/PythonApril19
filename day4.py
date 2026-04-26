@@ -91,10 +91,11 @@ data.reverse()
 print(data)
 
 data.sort(reverse=True)
-print(data)
+
 
 b = [5,6,7,7,[1,2,3]]
 print(len(b))
 print(b[4][1])
 item = b[4]
 print(item[1])
+ 
